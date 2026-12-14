@@ -60,12 +60,6 @@ Lisans sisteminin temel özellikleri:
 - **15 Günlük Deneme Sürümü:** Program, deneme süresi boyunca kullanılabilir.
 - **Aktivasyon Sistemi:** Tam sürüm kullanımı için lisans aktivasyonu gereklidir.
 
-### Deneme Sürümü
-
-MTP, kullanıcıların programı değerlendirebilmesi amacıyla **15 günlük deneme sürümü** sunar.
-
-Deneme süresinin tamamlanmasının ardından tam sürüm kullanımı için lisans aktivasyonu gereklidir.
-
 ---
 
 ## 4. Sistem Gereksinimleri
