@@ -1,4 +1,4 @@
-# MTP – Mekanik Tesisat Programı
+# MTP2.1 – Mekanik Tesisat Hesap Programı
 
 ### Mekanik Tesisat Mühendisliği Hesaplamaları İçin Profesyonel Yazılım
 
@@ -34,7 +34,7 @@ MTP ile aşağıdaki mekanik tesisat hesaplamalarını gerçekleştirebilirsiniz
 
 ## 2. Isıtma / Soğutma Modülü – Hesaplama Standartları
 
-MTP'nin Isıtma / Soğutma modülünde, sıcak su (Hot Water) ve soğutulmuş su (Chilled Water) tesisatlarına yönelik boru çapı ve debi hesaplamaları gerçekleştirilmektedir.
+MTP2.1'in Isıtma / Soğutma modülünde, sıcak su (Hot Water) ve soğutulmuş su (Chilled Water) tesisatlarına yönelik boru çapı ve debi hesaplamaları gerçekleştirilmektedir.
 
 Bu modülde aşağıdaki standart ve boru serileri kullanılmaktadır:
 
@@ -50,7 +50,7 @@ Hesaplamalarda seçilen boru serisine ve tesisat koşullarına bağlı olarak uy
 
 ## 3. Lisans ve Güvenlik Sistemi
 
-MTP, yazılımın lisanslı kullanımını ve yetkisiz kullanımın önlenmesini amaçlayan bir lisanslama altyapısına sahiptir.
+MTP2.1, yazılımın lisanslı kullanımını ve yetkisiz kullanımın önlenmesini amaçlayan bir lisanslama altyapısına sahiptir.
 
 Lisans sisteminin temel özellikleri:
 
@@ -77,7 +77,7 @@ MTP'nin güncel sürümünü indirmek için:
 
 1. GitHub üzerindeki **Releases** sayfasını açın.
 2. En güncel sürümü seçin.
-3. `MTP.exe` dosyasını bilgisayarınıza indirin.
+3. `MTP21.exe` dosyasını bilgisayarınıza indirin.
 4. İndirilen dosyayı çalıştırın.
 5. İlk çalıştırmada ekrandaki lisans veya deneme sürümü yönergelerini takip edin.
 
