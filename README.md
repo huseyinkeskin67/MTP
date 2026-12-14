@@ -2,7 +2,7 @@
 
 ### Mekanik Tesisat Mühendisliği Hesaplamaları İçin Profesyonel Yazılım
 
-MTP (Mekanik Tesisat Programı), mekanik tesisat mühendislerinin proje ve tasarım süreçlerinde ihtiyaç duyduğu boru çapı, debi ve hidrolik hesaplamalarını kolaylaştırmak amacıyla geliştirilmiş bir Windows masaüstü uygulamasıdır.
+MTP2.1 (Mekanik Tesisat Programı), mekanik tesisat mühendislerinin proje ve tasarım süreçlerinde ihtiyaç duyduğu boru çapı, debi ve hidrolik hesaplamalarını kolaylaştırmak amacıyla geliştirilmiş bir Windows masaüstü uygulamasıdır.
 
 Kullanıcı dostu arayüzü ve farklı mekanik tesisat uygulamalarına yönelik hesaplama modülleriyle mühendislik hesaplarının pratik, hızlı ve sistematik şekilde gerçekleştirilmesine yardımcı olur.
 
@@ -10,7 +10,7 @@ Kullanıcı dostu arayüzü ve farklı mekanik tesisat uygulamalarına yönelik 
 
 ## 1. Programın Hesaplama Özellikleri
 
-MTP ile aşağıdaki mekanik tesisat hesaplamalarını gerçekleştirebilirsiniz:
+MTP2.1 ile aşağıdaki mekanik tesisat hesaplamalarını gerçekleştirebilirsiniz:
 
 ### 1.1. Pis Su ve Temiz Su Tesisatı
 - Pis su boru çapı hesabı
@@ -66,7 +66,7 @@ Lisans sisteminin temel özellikleri:
 
 - **İşletim Sistemi:** Windows 10 / Windows 11
 - **Uygulama Türü:** Windows masaüstü uygulaması
-- **Çalıştırılabilir Dosya:** `MTP.exe`
+- **Çalıştırılabilir Dosya:** `MTP21.exe`
 - **İnternet Bağlantısı:** İndirme ve gerektiğinde lisans işlemleri için gerekli olabilir.
 
 ---
@@ -81,7 +81,7 @@ MTP'nin güncel sürümünü indirmek için:
 4. İndirilen dosyayı çalıştırın.
 5. İlk çalıştırmada ekrandaki lisans veya deneme sürümü yönergelerini takip edin.
 
-**[MTP – Güncel Sürümü İndir](https://github.com/huseyinkeskin67/MTP/releases)**
+**[MTP2.1 – Güncel Sürümü İndir](https://github.com/huseyinkeskin67/MTP/releases)**
 
 > Güvenlik notu: Windows SmartScreen veya antivirüs yazılımları, internetten indirilen uygulamalar için uyarı gösterebilir. Dosyayı çalıştırmadan önce indirme kaynağını ve dosyanın bütünlüğünü kontrol edin.
 
@@ -106,7 +106,7 @@ Program hakkında bilgi almak, lisans talebinde bulunmak, teknik destek veya gel
 
 ---
 
-## MTP – Mekanik Tesisat Hesaplarında Dijital Çözümler
+## MTP2.1 – Mekanik Tesisat Hesaplarında Dijital Çözümler
 
 **Mekanik tesisat mühendisliği hesaplamalarını daha pratik ve erişilebilir hale getirmek amacıyla geliştirilmiştir.**
 
